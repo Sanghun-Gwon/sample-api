@@ -2,6 +2,8 @@
 
 Spring Boot 기반의 샘플 REST API 프로젝트입니다.
 
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/Sanghun-Gwon/sample-api)
+
 ## 기술 스택
 
 - Java 21
@@ -19,6 +21,7 @@ sample-api/
 ├── gradlew                   # Gradle Wrapper (Unix)
 ├── Dockerfile                # Docker 이미지 빌드
 ├── docker-compose.yml        # Docker Compose 설정
+├── .gitignore                # Git 제외 파일 설정
 ├── gradle/
 │   └── wrapper/
 │       └── gradle-wrapper.properties
